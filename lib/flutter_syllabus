@@ -1,0 +1,742 @@
+Level 1 — Programming foundations
+Before becoming an advanced Flutter developer, you need strong programming fundamentals.
+
+1. Dart programming language
+- What is Dart?
+- Dart architecture and execution.
+- Variables and data types.
+- var, final and const.
+- Operators.
+- Conditions and loops.
+- Functions and parameters.
+- Optional and named parameters.
+- Arrow functions.
+- Lists, Sets and Maps.
+- Strings and collections.
+- Null safety.
+- Late keyword.
+- Type casting.
+- Exception handling.
+- Classes and objects.
+- Constructors.
+- Named constructors.
+- Inheritance.
+- Encapsulation.
+- Abstraction.
+- Polymorphism.
+- Mixins.
+- Interfaces.
+- Abstract classes.
+- Extension methods.
+- Generics.
+- Enums.
+- Records and patterns.
+- Functional programming basics.
+- Futures and async/await.
+- Streams.
+- Isolates.
+- Event loop.
+- Memory management.
+- Dart packages and libraries.
+2. Advanced Dart
+- Future and FutureBuilder concepts.
+- Stream and StreamController.
+- Future.wait.
+- Completers.
+- Async generators.
+- Extension types.
+- Callable classes.
+- Higher-order functions.
+- Functional programming.
+- Error propagation.
+- Concurrency.
+- Isolate communication.
+- Microtasks and event queues.
+Level 2 — Flutter fundamentals
+3. Flutter introduction
+- What is Flutter?
+- Flutter architecture.
+- How Flutter works internally.
+- Flutter SDK.
+- Flutter engine.
+- Flutter framework.
+- Widget tree.
+- Element tree.
+- Render tree.
+- Flutter rendering pipeline.
+- Hot reload vs hot restart.
+- Flutter project structure.
+- pubspec.yaml.
+- Assets and fonts.
+- Flutter CLI commands.
+- Debug and release modes.
+4. Widgets
+- What is a widget?
+- StatelessWidget.
+- StatefulWidget.
+- State class.
+- Widget lifecycle.
+- BuildContext.
+- initState.
+- didChangeDependencies.
+- didUpdateWidget.
+- setState.
+- dispose.
+- Keys.
+- GlobalKey.
+- ValueKey.
+- ObjectKey.
+- UniqueKey.
+- Widget composition.
+- Custom widgets.
+- Reusable widgets.
+- Widget rebuilds.
+5. Flutter UI development
+- Material Design.
+- Cupertino widgets.
+- Scaffold.
+- AppBar.
+- Container.
+- SizedBox.
+- Padding.
+- Margin.
+- Row and Column.
+- Stack and Positioned.
+- Expanded and Flexible.
+- Wrap.
+- ListView.
+- GridView.
+- SingleChildScrollView.
+- CustomScrollView.
+- Slivers.
+- Tables.
+- Cards.
+- Buttons.
+- Text fields.
+- Forms.
+- Validation.
+- Dialogs.
+- Bottom sheets.
+- SnackBars.
+- Tabs.
+- Drawers.
+- Navigation bars.
+- Custom painters.
+- Custom shapes.
+- Themes.
+- Light and dark mode.
+- Responsive UI.
+- Adaptive UI.
+- Screen orientation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+15
+
+
+
+
+
+
+
+
+
+
+
+Level 3 — Navigation and application development
+6. Navigation
+- Navigator 1.0.
+- Navigator 2.0.
+- Named routes.
+- Route arguments.
+- Passing data between screens.
+- Returning data from screens.
+- Deep linking.
+- Nested navigation.
+- go_router.
+- Route guards.
+- Authentication-based navigation.
+- Navigation architecture.
+7. State management
+
+This is one of the most important areas.
+- What is state management?
+- Local state vs global state.
+- setState.
+- InheritedWidget.
+- InheritedNotifier.
+- ChangeNotifier.
+- Provider.
+- MultiProvider.
+- Consumer.
+- Selector.
+- ProxyProvider.
+- Riverpod.
+- BLoC.
+- Cubit.
+- GetX.
+- Redux.
+- ValueNotifier.
+- ValueListenableBuilder.
+- State management comparisons.
+- Managing complex application state.
+- State persistence.
+We will study Provider deeply first because you have already worked with it. Then we will learn other approaches and understand when to choose each one.
+Level 4 — API and backend integration
+8. API integration
+- What is an API?
+- REST API.
+- HTTP methods.
+- GET, POST, PUT, PATCH, DELETE.
+- HTTP status codes.
+- JSON.
+- JSON serialization.
+- Model classes.
+- fromJson and toJson.
+- Manual JSON parsing.
+- json_serializable.
+- HTTP package.
+- Dio package.
+- Interceptors.
+- Request headers.
+- Query parameters.
+- Form-data.
+- File uploads.
+- File downloads.
+- API error handling.
+- Timeout handling.
+- Retry mechanisms.
+- Pagination.
+- Infinite scrolling.
+- Search and filtering.
+- API caching.
+- Token refresh.
+- Cancel requests.
+- Concurrent requests.
+9. Backend communication
+- REST architecture.
+- WebSockets.
+- Socket.IO.
+- Real-time communication.
+- Firebase.
+- Firestore.
+- Firebase Authentication.
+- Firebase Storage.
+- Firebase Cloud Messaging.
+- Push notifications.
+- Background notifications.
+- WebRTC.
+- OAuth 2.0.
+- JWT authentication.
+- AWS basics.
+- AWS Cognito.
+- Backend integration with Java, Node.js and other technologies.
+Level 5 — Architecture and professional coding
+10. Software architecture
+- What is software architecture?
+- MVC.
+- MVP.
+- MVVM.
+- Clean Architecture.
+- Layered Architecture.
+- Feature-first architecture.
+- Domain-driven design basics.
+- Repository pattern.
+- Service pattern.
+- Dependency injection.
+- SOLID principles.
+- DRY.
+- KISS.
+- Separation of concerns.
+- Single responsibility.
+- Design patterns.
+- Factory pattern.
+- Singleton pattern.
+- Observer pattern.
+- Strategy pattern.
+- Adapter pattern.
+- Builder pattern.
+- Dependency inversion.
+- Code reusability.
+- Modular architecture.
+11. Professional project structure
+- Feature-based folders.
+- Models and DTOs.
+- Repositories.
+- Services.
+- Providers.
+- ViewModels.
+- UI components.
+- Common widgets.
+- Shared utilities.
+- Constants.
+- Environment configurations.
+- Development, staging and production.
+- Dependency management.
+- Scalable folder structures.
+- Code documentation.
+- Naming conventions.
+- Clean code.
+- Refactoring.
+Level 6 — Local storage and databases
+12. Data storage
+- SharedPreferences.
+- Flutter Secure Storage.
+- SQLite.
+- sqflite.
+- Drift.
+- Hive.
+- Isar.
+- ObjectBox.
+- File storage.
+- Local caching.
+- Offline-first applications.
+- Data synchronization.
+- Database migrations.
+- Data relationships.
+- CRUD operations.
+- Encryption at rest.
+Level 7 — Native mobile development
+13. Android development with Flutter
+- Android project structure.
+- Android Manifest.
+- Gradle.
+- Build variants.
+- Permissions.
+- Platform channels.
+- MethodChannel.
+- EventChannel.
+- Basic Kotlin.
+- Java integration.
+- Native Android SDK.
+- Background services.
+- WorkManager.
+- App lifecycle.
+- Android notifications.
+- Android app signing.
+14. iOS development with Flutter
+- iOS project structure.
+- Xcode basics.
+- Info.plist.
+- CocoaPods.
+- Swift basics.
+- Platform channels.
+- iOS permissions.
+- Push notifications.
+- Background tasks.
+- App lifecycle.
+- Certificates and provisioning.
+- App Store deployment.
+15. Advanced native integrations
+- Camera.
+- Gallery.
+- Location.
+- GPS.
+- Maps.
+- Bluetooth.
+- NFC.
+- Contacts.
+- Microphone.
+- Media playback.
+- CallKit.
+- VoIP.
+- Biometric authentication.
+- Sensors.
+- Custom native plugins.
+- Method channels.
+- Event channels.
+- FFI.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+13
+
+
+
+
+
+
+
+
+
+
+
+Level 8 — Advanced Flutter development
+16. Animations
+- Implicit animations.
+- Explicit animations.
+- AnimationController.
+- Tween.
+- CurvedAnimation.
+- Hero animations.
+- AnimatedBuilder.
+- Custom transitions.
+- Lottie.
+- Rive.
+- Custom animation controllers.
+17. Custom UI development
+- CustomPainter.
+- Canvas.
+- Paths.
+- Clipping.
+- CustomScrollView.
+- SliverAppBar.
+- Advanced gestures.
+- GestureDetector.
+- InteractiveViewer.
+- Custom layouts.
+- Complex UI components.
+18. Responsive and cross-platform development
+- Mobile layouts.
+- Tablet layouts.
+- Desktop layouts.
+- Flutter Web.
+- Windows.
+- macOS.
+- Linux.
+- Responsive breakpoints.
+- Adaptive widgets.
+- Mouse and keyboard support.
+- Platform-specific UI.
+- Desktop window management.
+- Web routing.
+- Web performance.
+Level 9 — Testing and debugging
+19. Testing
+- Why testing matters.
+- Unit testing.
+- Widget testing.
+- Integration testing.
+- Mocking.
+- Mockito.
+- Mocktail.
+- Fake repositories.
+- Test coverage.
+- Golden tests.
+- API testing.
+- Testing Provider.
+- Testing BLoC.
+- Automated testing.
+- Continuous integration testing.
+20. Debugging
+- Flutter DevTools.
+- Debug console.
+- Breakpoints.
+- Debugger.
+- Logging.
+- Memory profiler.
+- Performance profiler.
+- Network inspection.
+- Widget inspector.
+- Common Flutter exceptions.
+- Render overflow.
+- Memory leaks.
+- App crashes.
+- Crashlytics.
+- ANR basics.
+Level 10 — Performance and security
+21. Performance optimization
+- Widget rebuild optimization.
+- const widgets.
+- List optimization.
+- Lazy loading.
+- Image optimization.
+- Memory management.
+- Isolates for heavy tasks.
+- Frame rendering.
+- Jank.
+- 60 FPS and 120 FPS.
+- App startup optimization.
+- Network optimization.
+- Database optimization.
+- Performance profiling.
+- Reducing unnecessary rebuilds.
+22. Security
+- Secure API communication.
+- HTTPS.
+- SSL/TLS basics.
+- Certificate pinning.
+- JWT security.
+- OAuth security.
+- Secure token storage.
+- Encryption.
+- Hashing.
+- crypto package.
+- Data protection.
+- Obfuscation.
+- Environment variables.
+- Sensitive information management.
+- Root and jailbreak detection basics.
+Level 11 — Production and deployment
+23. Build and release
+- Debug vs profile vs release.
+- APK.
+- AAB.
+- Android signing.
+- iOS IPA.
+- App versioning.
+- Build flavors.
+- Environment configuration.
+- App icons.
+- Splash screens.
+- Play Store deployment.
+- App Store deployment.
+- TestFlight.
+- Internal testing.
+- Release management.
+- App updates.
+- Rollback strategies.
+24. DevOps and development tools
+- Git.
+- GitHub.
+- Git branching.
+- Pull requests.
+- Merge conflicts.
+- Code reviews.
+- Git workflows.
+- CI/CD.
+- GitHub Actions.
+- Fastlane.
+- Automated builds.
+- Automated deployment.
+- Firebase App Distribution.
+- Environment management.
+Level 12 — Senior developer knowledge
+This is where we move beyond simply knowing Flutter widgets and packages.
+
+25. Advanced software engineering
+- Advanced OOP.
+- Advanced SOLID.
+- Design pattern selection.
+- Architecture trade-offs.
+- Technical debt.
+- Refactoring large projects.
+- Modular applications.
+- Multi-developer projects.
+- Code review.
+- API contract design.
+- Error-handling strategies.
+- Backward compatibility.
+- Scalability.
+- Maintainability.
+- Technical documentation.
+26. Real-world engineering
+- Understanding business requirements.
+- Breaking requirements into tasks.
+- Estimating development time.
+- Choosing the right packages.
+- Evaluating package quality.
+- Managing dependencies.
+- Handling production bugs.
+- Working with backend developers.
+- Working with designers.
+- Handling changing requirements.
+- Legacy code maintenance.
+- Performance troubleshooting.
+- Release planning.
+- Technical decision-making.
+27. Interview and problem-solving preparation
+- Dart interview questions.
+- Flutter interview questions.
+- OOP questions.
+- Architecture questions.
+- API integration questions.
+- State management questions.
+- Scenario-based questions.
+- DSA.
+- Basic algorithms.
+- Data structures.
+- Problem-solving.
+- Coding rounds.
+- Practical Flutter tasks.
+- System design basics.
+- Mobile application system design.
+
+Level 13 — Real-world projects
+Reading all these topics is not enough. We need to apply them.
+
+Here are the projects I want us to build progressively.
+
+
+
+
+
+
+
+
+
+
+Project 1: Authentication application
+Beginner
+- Login and registration
+- Form validation
+- API integration
+- Token management
+
+
+
+
+
+
+
+
+
+
+
+
+
+Project 2: E-commerce application
+Intermediate
+- Product listing
+- Search and filters
+- Cart and checkout
+- Provider
+- Database and API
+
+
+
+
+
+
+
+
+
+
+
+
+
+Project 3: Real-time chat application
+Intermediate
+- WebSockets
+- Socket.IO
+- Media sharing
+- Notifications
+- Chat architecture
+
+
+
+
+
+
+
+
+
+
+
+
+
+Project 4: Healthcare application
+Advanced
+- Doctor and patient modules
+- Appointment management
+- Patient records
+- Real-time notifications
+- Complex state management
+
+
+
+
+
+
+
+
+
+
+
+
+
+Project 5: Enterprise application
+Professional
+- Clean Architecture
+- Multiple modules
+- Advanced authentication
+- Testing
+- CI/CD
+- Production deployment
+
+
+
+How I want us to study
+I don't want you to just memorize interview answers. I want you to understand how things work.
+
+For every topic, we will follow this learning method:
+1. 1. What is it?
+
+   Explain the topic from zero using very easy English.
+2. 2. Why do we need it?
+
+   Understand the real problem it solves.
+3. 3. How does it work internally?
+
+   Understand the actual working process.
+4. 4. Syntax and examples
+
+   Write simple Dart and Flutter code.
+5. 5. Real-world examples
+
+   Understand where professional developers use it.
+6. 6. Practical tasks
+
+   Write code yourself without blindly copying.
+7. 7. Common mistakes
+
+   Learn what beginners and experienced developers sometimes get wrong.
+8. 8. Interview questions
+
+   Prepare beginner, intermediate and advanced questions.
+9. 9. Assessment
+
+   I will check your answers, correct your English and explain your mistakes.
+My recommended learning timeline
+This is a suggested schedule, not a promise that you'll become senior in this amount of time.
+Stage	Suggested duration
+Dart and programming foundations	3–4 weeks
+Flutter fundamentals and UI	4–5 weeks
+Navigation and state management	3 weeks
+API and backend integration	3–4 weeks
+Architecture and databases	4 weeks
+Native development	3–4 weeks
+Advanced Flutter	4 weeks
+Testing, security and performance	4 weeks
+Deployment and DevOps	2–3 weeks
+Advanced projects and system design	6–8 weeks
+
+Approximately 9–12 months of structured learning and practical work, depending on your daily time and starting knowledge.

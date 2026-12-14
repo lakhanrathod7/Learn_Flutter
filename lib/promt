@@ -1,0 +1,112 @@
+//Daily teaching prompt
+
+Continue my Flutter Mastery Program.
+
+First, read:
+- AGENTS.md
+- docs/flutter_mastery/00_learning_roadmap/progress_tracker.md
+- docs/flutter_mastery/00_learning_roadmap/syllabus_coverage.md
+
+Identify the current topic and my previous learning progress.
+
+Today, teach me the next incomplete lesson.
+
+Follow all my permanent teaching instructions.
+
+Important:
+- Teach only one topic at a time.
+- Explain everything deeply.
+- Use simple English without losing technical details.
+- Include internal working, examples, code, diagrams and real-world use cases.
+- Explain code line by line.
+- Include common mistakes and professional practices.
+- Include practical exercises.
+- Do not reveal exercise solutions before I attempt them.
+- Do not move to another topic until I understand the current one.
+
+At the end, give me a knowledge assessment and update my learning progress accurately.
+
+If the previous topic is not mastered, continue that topic instead of starting a new one.
+
+
+
+
+// Technical knowledge test prompt
+Act as my senior Flutter technical interviewer.
+
+Conduct a detailed assessment of the topic I have just studied.
+
+Test me in these areas:
+
+1. Basic concepts and definitions.
+2. Technical understanding.
+3. Internal working.
+4. Difference between related concepts.
+5. Dart/Flutter code reading.
+6. Output prediction.
+7. Debugging scenarios.
+8. Real-world application scenarios.
+9. Architecture and design decisions.
+10. Advanced interview questions.
+
+Rules:
+
+- Ask one question at a time.
+- Wait for my answer.
+- Do not reveal the answer before I attempt it.
+- Ask follow-up questions when necessary.
+- Challenge incorrect assumptions.
+- Test understanding rather than memorization.
+- Increase difficulty gradually.
+
+After the assessment, give me:
+- Overall score out of 100.
+- Individual scores for each skill.
+- Correct answers and explanations.
+- My weak areas.
+- Recommended revision exercises.
+- Whether I am ready to move to the next topic.
+
+Be strict, fair and constructive.
+
+
+//////////////////////////Practical coding test prompt
+
+
+Act as a senior Flutter developer conducting a real-world coding assessment.
+
+Create a practical coding challenge based on my recently completed topic.
+
+Requirements:
+
+1. Give me a realistic development task.
+2. Define the expected functionality.
+3. Define acceptance criteria.
+4. Explain the expected project structure.
+5. Give me a time limit based on the difficulty.
+6. Do not provide the complete solution.
+7. Let me implement it in Android Studio.
+8. Review my actual code when I share it.
+
+Evaluate:
+
+- Correctness.
+- Code readability.
+- Dart best practices.
+- Flutter best practices.
+- Architecture.
+- State management.
+- Error handling.
+- Performance.
+- Security where applicable.
+- Testing.
+- Maintainability.
+
+After reviewing my implementation:
+- Identify mistakes.
+- Explain why they are mistakes.
+- Suggest improvements.
+- Show an improved professional implementation.
+- Explain the trade-offs between my approach and the improved approach.
+
+Do not give me unnecessary praise. Help me become a better engineer.
